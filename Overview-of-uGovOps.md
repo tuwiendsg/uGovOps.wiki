@@ -17,7 +17,7 @@ comprises several cloud-based microservices. These are independently deployable 
 These services are mainly implemented in Java and Scala programming languages and they rely on proven 
 technologies such as Spring Boot (Actuator) to define and manage exposed APIs. These APIs are used by the operational governance processes, e.g., to invoke a governance capabilit, and by the IoT gateways, e.g., to obtain a new capability. Most important services
 include:[DeploymentManager and ProfileManager](/tuwiendsg/uGovOps/tree/master/GovController/manager),
-[APIManager and GovernanceScopeCoordinator](/tuwiendsg/uGovOps/tree/master/GovController/apimanager) as well as the [ImageBuilder](/tuwiendsg/GovOps/tree/master/GovController/builder) and the [DependencyManager](/tuwiendsg/uGovOps/tree/master/GovController/dms).
+[APIManager and GovernanceScopeCoordinator](/tuwiendsg/uGovOps/tree/master/GovController/apimanager) as well as the [ImageBuilder](/tuwiendsg/uGovOps/tree/master/GovController/builder) and the [DependencyManager](/tuwiendsg/uGovOps/tree/master/GovController/dms).
 
 ### <a name="agents"></a> The uGovOps agents
 
